@@ -48,3 +48,23 @@ CodeAlpha_HeartDisease/
 ├── app.py                          # Multi-view Streamlit web application
 ├── .gitignore                      # Git ignore rules
 └── README.md                       # Project documentation
+2. Install Dependencies
+Bash
+pip install numpy pandas scikit-learn joblib streamlit
+3. Train & Generate Model Artifacts (Optional if Using Prebuilt Bundle)
+Bash
+python train_pipeline.py
+4. Launch the Streamlit App
+Bash
+python -m streamlit run app.py
+Disclaimer
+This application is built strictly for educational and portfolio demonstration purposes. It is not a certified medical device and should not be used for clinical diagnosis, treatment decisions, or medical advice. Always consult a qualified healthcare professional regarding cardiovascular health concerns.
+
+Credits & Acknowledgments
+Author: Akshya Gharat
+
+Internship Program: CodeAlpha — Data Science / Machine Learning Internship (Task 4: Heart Disease Prediction)
+
+Dataset: UCI Machine Learning Repository — Heart Disease Dataset (heart_disease_uci.csv, multi-cohort Cleveland, Hungarian, Switzerland, and VA Long Beach records)
+
+Core Libraries & Tools: Python, NumPy, pandas, scikit-learn, Joblib, and Streamlit\
